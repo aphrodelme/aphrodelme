@@ -52,7 +52,7 @@ Lowering a cap, pausing, resuming and revoking take effect in the same block. Up
 | Agent verification | 5 USDG |
 | Payer checks | 1,000 a month included; then 500 credits for 1 USDG, 2 credits a check |
 | Merchant payments | 0.2% of each forward |
-| Data | 1,000 signed calls for 1 USDG, or $0.001 a call |
+| Data | 1,000 signed calls for 1 USDG |
 | Data providers | 1% of each forward |
 
 ## Repositories
